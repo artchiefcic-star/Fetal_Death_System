@@ -1,0 +1,25 @@
+actually default global left and right is 0mm
+
+province: top30mm left:40mm , City/Municapility: top 35mm left 55mm , Registry No. : top 32mm left 171mm ,
+
+2nd line/section of paper:
+Name: top 45mm left 45mm , Middle: top 45mm left 102mm, last: 45mm 155mm
+
+next linesection:
+SEX (Male/Female/Undetermined): top 56mm left 50mm , Date of delivery day: top 56mm left 132mm month: top 56mm left 155mm Year: top 56mm left 181mm
+
+next linesection:
+Place of delivery: top 68mm left 37mm, (Name of Hospital/Clinic/Institution/House No., St., Barangay): top 68mm left 53mm (City/Municipality): top 68mm left 107mm (Province): top 68mm left 167mm
+
+next line/section:
+TYPE OF DELIVERY (Single, Twin, Triplet, etc.): top 74mm left 74mm IF MULTIPLE DELIVERY, FETUS WAS (First, Second, Third, etc.): top 74mm left 174mm
+
+next line/section:
+METHOD OF DELIVERY: top 88mm left 34mm BIRTH ORDER (first, second, third, etc.): top87mm left 106mm WEIGHT OF FETUS: top 88mm left 165mm
+
+next line/section:
+MAIDEN NAME First: top 97.5mm left 72mm  Middle: top 97.5mm left 113mm  Last: top 97.5mm left 152mm
+
+next line/section:
+Citizenship: top 109mm left 38mm  Religion: top 109mm left 73mm  Occupation: top 109mm left 120mm Age at the time of this delivery: top 109mm left 174mm
+
